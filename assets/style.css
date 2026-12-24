@@ -302,8 +302,18 @@ a:hover { color: var(--accent); }
 .table-wrap tbody tr { border-top: 1px solid var(--border-soft); }
 .table-wrap th:last-child, .table-wrap td:last-child { text-align: right; }
 
+/* ---------- Fork me on GitHub リボン ---------- */
+/* 右上のリボン（149px）とメニューが重ならないように、足りない分だけ余白をとる */
+body:has(> a > .attachment-full) .site-header {
+  padding-right: max(0px, calc(149px - (100vw - min(100vw, 1200px)) / 2 - 16px));
+}
+
 /* ---------- モバイル ---------- */
 @media (max-width: 640px) {
+  /* 狭い画面ではメニューボタンを覆うため、リボンを表示しない */
+  body > a:has(> .attachment-full) { display: none; }
+  body:has(> a > .attachment-full) .site-header { padding-right: 0; }
+
   body { font-size: 15px; }
   h2 { font-size: 26px; }
   .container { padding: 0 20px; }
