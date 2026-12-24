@@ -1,27 +1,148 @@
 <!DOCTYPE html>
-<html>
+<html lang="ja">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>nakagawa-takayoshi</title>
-  <link href="https://maxcdn.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css" rel="stylesheet" integrity="sha384-wvfXpqpZZVQGK6TAh5PVlGOfQNHSoD2xbE+QkPxCAFlNEevoEH3Sl0sibVcOQVnN" crossorigin="anonymous">
-  <link rel="stylesheet" type="text/css" href="stylesheet.css">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>nakagawa-takayoshi Downloads</title>
+  <meta name="description" content="個人で開発しているアプリの最新版と過去のリリースを配布しています。">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700&amp;family=Noto+Sans+JP:wght@400;500;700&amp;family=Space+Grotesk:wght@500;700&amp;display=swap">
+  <link rel="stylesheet" href="assets/style.css">
+  <script src="assets/site.js" defer></script>
 </head>
 <body>
-    <header>
-    <div class="container">
-      <div class="header-left">
-        <img class="logo" src="https://prog-8.com/images/html/advanced/main_logo.png">
-      </div>
-      <span class="fa fa-bars menu-icon"></span>
-      <div class="header-right">
-        <a href="https://github.com/nakagawa-takayoshi/Investigation-test/releases">サンプルコード</a> <br>
-        <a href="https://github.com/nakagawa-takayoshi/work-uml/releases">UML</a> <br>
-        <a href="https://github.com/nakagawa-takayoshi/KTermMonitor/releases">KTerm</a> <br>
-        <a href="https://github.com/nakagawa-takayoshi/GitLabTool.App/releases">GitLabTool</a> <br>
-      </div>
-    </div>
+<div class="container">
+
+  <header class="site-header">
+    <a class="brand" href="index.html">
+      <span class="brand-icon"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"></path></svg></span>
+      <span><span class="only-desktop">nakagawa-takayoshi </span>Downloads</span>
+    </a>
+    <button class="menu-button" type="button" aria-label="メニューを開く" aria-expanded="false" aria-controls="site-nav">
+      <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"></path></svg>
+    </button>
+    <nav class="site-nav" id="site-nav" aria-label="メイン">
+      <a href="#apps">アプリ</a>
+      <a href="#releases">最近のリリース</a>
+      <a href="#verify">安全な使い方</a>
+      <a href="#contact">お問い合わせ</a>
+    </nav>
   </header>
-  <a href="https://github.com/you"><img style="position: absolute; top: 0; right: 0; border: 0;" decoding="async" loading="lazy" width="149" height="149" src="https://github.blog/wp-content/uploads/2008/12/forkme_right_orange_ff7600.png?resize=149%2C149" class="attachment-full size-full" alt="Fork me on GitHub" data-recalc-dims="1"></a>
+
+  <main>
+    <section class="hero">
+      <p class="hero-prompt">$ download --latest</p>
+      <h1>つくったツールを、<br>ここからダウンロード。</h1>
+      <p class="hero-lead only-desktop">個人で開発しているアプリの最新版と過去のリリースを配布しています。すべて無料で使えます。ソースコードは GitHub で公開しています。</p>
+      <p class="hero-lead only-mobile">個人開発アプリの最新版を配布しています。</p>
+    </section>
+
+    <section class="apps" id="apps" aria-label="アプリ一覧">
+      <div class="apps-head only-desktop">
+        <h2>アプリ一覧</h2>
+        <!-- 複数の OS に対応したら、絞り込みボタンを戻す（動作は assets/site.js に実装済み）
+        <div class="os-filter" role="group" aria-label="対応 OS で絞り込む">
+          <button type="button" data-os="all" aria-pressed="true">すべて</button>
+          <button type="button" data-os="Windows" aria-pressed="false">Windows</button>
+          <button type="button" data-os="macOS" aria-pressed="false">macOS</button>
+          <button type="button" data-os="Linux" aria-pressed="false">Linux</button>
+        </div>
+        -->
+      </div>
+
+      <!-- アプリを追加するときは article を複製する。
+           data-platforms は絞り込みに使用（Windows / macOS / Linux を空白区切り）。 リリースページは apps/ に置く。 -->
+      <div class="app-grid">
+        <article class="app-card" data-platforms="Windows">
+          <div class="app-title">
+            <span class="app-icon tint-orange" aria-hidden="true">G</span>
+            <div>
+              <h3>GitLabTool</h3>
+              <p class="app-meta">0.0.0.2 · <span class="only-desktop">2025-09-09</span><span class="only-mobile">Windows</span></p>
+            </div>
+          </div>
+          <p class="app-desc only-desktop">GitLab での作業に使うコミットメッセージやブランチ名を、定型文から作ってコピーできるツール。</p>
+          <ul class="tags only-desktop" aria-label="対応 OS"><li>Windows</li></ul>
+          <div class="app-actions">
+            <a class="btn btn-primary" href="apps/gitlabtool.html"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"></path></svg>ダウンロード</a>
+            <a class="btn only-desktop" href="https://github.com/nakagawa-takayoshi/GitLabTool.App/releases">リリースノート</a>
+          </div>
+        </article>
+
+        <article class="app-card" data-platforms="Windows">
+          <div class="app-title">
+            <span class="app-icon tint-blue" aria-hidden="true">K</span>
+            <div>
+              <h3>KTerm</h3>
+              <p class="app-meta">0.2 · <span class="only-desktop">2024-02-19</span><span class="only-mobile">Windows</span></p>
+            </div>
+          </div>
+          <p class="app-desc only-desktop">シリアルポート通信用のモニターツール（開発中）。</p>
+          <ul class="tags only-desktop" aria-label="対応 OS"><li>Windows</li></ul>
+          <div class="app-actions">
+            <a class="btn btn-primary" href="apps/kterm.html"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"></path></svg>ダウンロード</a>
+            <a class="btn only-desktop" href="https://github.com/nakagawa-takayoshi/KTermMonitor/releases">リリースノート</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section" id="releases" aria-labelledby="rel-h">
+      <h2 id="rel-h">最近のリリース</h2>
+      <ol class="release-list">
+        <li>
+          <time datetime="2025-09-09">2025-09-09</time>
+          <span class="release-name">GitLabTool <span>0.0.0.2</span></span>
+          <span class="release-note">課題 URL のペースト機能を追加。アイコン表示を改善。</span>
+          <a href="apps/gitlabtool.html" aria-label="GitLabTool 0.0.0.2 の詳細">詳細 →</a>
+        </li>
+        <li>
+          <time datetime="2025-09-02">2025-09-02</time>
+          <span class="release-name">GitLabTool <span>0.0.0.1</span></span>
+          <span class="release-note">最初のリリース。</span>
+          <a href="apps/gitlabtool.html" aria-label="GitLabTool 0.0.0.1 の詳細">詳細 →</a>
+        </li>
+        <li>
+          <time datetime="2024-02-19">2024-02-19</time>
+          <span class="release-name">KTerm <span>0.2</span></span>
+          <span class="release-note">コマンドラインオプションを追加。</span>
+          <a href="apps/kterm.html" aria-label="KTerm 0.2 の詳細">詳細 →</a>
+        </li>
+        <li>
+          <time datetime="2024-02-13">2024-02-13</time>
+          <span class="release-name">KTerm <span>0.1</span></span>
+          <span class="release-note">最初のリリース。</span>
+          <a href="apps/kterm.html" aria-label="KTerm 0.1 の詳細">詳細 →</a>
+        </li>
+      </ol>
+    </section>
+
+    <section class="verify" id="verify" aria-labelledby="verify-h">
+      <div class="verify-text">
+        <h2 id="verify-h">安全に使うために</h2>
+        <p class="muted">ファイルはすべて GitHub の公式リポジトリから配布しています。ダウンロード元の URL が次のアドレスで始まるか確認してください。それ以外で配布されているファイルは公式のものではありません。</p>
+      </div>
+      <pre tabindex="0" aria-label="公式の配布元"><code><span class="muted"># 公式の配布元</span>
+https://github.com/nakagawa-takayoshi/</code></pre>
+    </section>
+
+    <section class="contact" id="contact" aria-labelledby="contact-h">
+      <div>
+        <h2 id="contact-h">不具合報告・ご要望</h2>
+        <p class="muted">使っているアプリ名とバージョンを添えて、メールでお知らせください。</p>
+      </div>
+      <!-- TODO: 公開用のメールアドレスに差し替える -->
+      <a class="btn btn-primary" href="mailto:you@example.com">[YOUR EMAIL]</a>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <span>© 2026 nakagawa-takayoshi</span>
+    <!-- TODO: 利用規約・プライバシーのページを用意してリンクする -->
+    <span class="footer-links"><a href="#">利用規約</a><a href="#">プライバシー</a><span class="mono">Hosted on GitHub Pages</span></span>
+  </footer>
+
+</div>
 </body>
 </html>
